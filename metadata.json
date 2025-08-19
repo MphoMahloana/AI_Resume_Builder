@@ -1,0 +1,5 @@
+{
+  "name": "Intelligent Resume Generator",
+  "description": "An intelligent resume generation system that creates customized, ATS-friendly resumes based on user inputs, powered by Gemini. Features include AI content generation, keyword optimization, template selection, and job description matching.",
+  "requestFramePermissions": []
+}
